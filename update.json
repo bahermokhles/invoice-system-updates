@@ -1,5 +1,6 @@
 {
   "version": "24.4.0",
-  "url": "https://github.com/bahermokhles/invoice-system-updates/releases/download/v24.4.0/InvoiceSystem.exe",
-  "notes": "إصدار تحديث جديد"
+  "url": "https://github.com/bahermokhles/invoice-system-updates/releases/download/v24.5.9/InvoiceSystem.exe",
+  "sha256": "0E7ABF2AC226255A87EFF59A7EEF035FA318354EAF0C79DF2BF40AD06EB27CC3",
+  "notes": "تحسينات إرسال الفواتير والتقارير عبر واتساب وإضافة قائمة إعدادات البرنامج"
 }
