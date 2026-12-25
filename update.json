@@ -1,6 +1,6 @@
 {
-  "version": "40.0.21",
-  "url": "https://github.com/bahermokhles/invoice-system-updates/releases/download/v40.0.21/InvoiceSystem.exe",
-  "sha256": "59d4cfe9fba82199d8bfb831e99a68ba4ed8abb64cd2ce5018290b3ec6c28765",
+  "version": "40.0.24",
+  "url": "https://github.com/bahermokhles/invoice-system-updates/releases/download/v40.0.24/InvoiceSystem.exe",
+  "sha256": "126c80fe666bae93a4a315398e2d8be9d24147a3ca8fcc9ef58c815cd07667b2",
   "notes": "تحسينات إرسال الفواتير والتقارير عبر واتساب وإضافة قائمة إعدادات البرنامج"
 }
